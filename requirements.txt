@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn>=0.13
+# 참고: Python 3.8에서는 최신 numpy/pandas/matplotlib가 설치되지 않는다. 3.8을 쓴다면 아래처럼 고정한다.
+#   numpy<2
+#   pandas<2.1
+#   matplotlib<3.8
+# (이 프로젝트는 Python 3.9 + numpy 2.0 + pandas 2.3 환경에서 테스트했다.)
